@@ -1,4 +1,4 @@
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://github.com/muceylann/SkyAnalytics-Passenger-Satisfaction)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/muceylann/SkyAnalytics-Passenger-Satisfaction/blob/main/SkyAnalytics.ipynb)
 
 # ✈️ SkyAnalytics: Passenger Satisfaction Prediction
 
